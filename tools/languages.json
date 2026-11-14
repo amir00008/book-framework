@@ -1,0 +1,293 @@
+{
+  "_about": "Per-language data for the shared tools. Language is data, never doctrine. Each key is a language pack (an ISO 639-1 code). To add a language, add a pack here and nothing in the tools changes. number_words: cardinals and ordinals for {num_word} and {num_ordinal} in chapter headings, with join as the separator in compounds (\"Twenty-One\", \"Dvadeset prvo\"). meta_prefixes: working-note openings that compile.py strips from the top of a chapter file. Every language's prefixes are active in every book. book_defaults: what new_book.py writes into a new book's book.config.json for this prose language.",
+  "en": {
+    "name": "English",
+    "number_words": {
+      "ones": [
+        "",
+        "One",
+        "Two",
+        "Three",
+        "Four",
+        "Five",
+        "Six",
+        "Seven",
+        "Eight",
+        "Nine",
+        "Ten",
+        "Eleven",
+        "Twelve",
+        "Thirteen",
+        "Fourteen",
+        "Fifteen",
+        "Sixteen",
+        "Seventeen",
+        "Eighteen",
+        "Nineteen"
+      ],
+      "tens": [
+        "",
+        "",
+        "Twenty",
+        "Thirty",
+        "Forty",
+        "Fifty",
+        "Sixty",
+        "Seventy",
+        "Eighty",
+        "Ninety"
+      ],
+      "ord_ones": [
+        "",
+        "First",
+        "Second",
+        "Third",
+        "Fourth",
+        "Fifth",
+        "Sixth",
+        "Seventh",
+        "Eighth",
+        "Ninth",
+        "Tenth",
+        "Eleventh",
+        "Twelfth",
+        "Thirteenth",
+        "Fourteenth",
+        "Fifteenth",
+        "Sixteenth",
+        "Seventeenth",
+        "Eighteenth",
+        "Nineteenth"
+      ],
+      "ord_tens": [
+        "",
+        "",
+        "Twentieth",
+        "Thirtieth",
+        "Fortieth",
+        "Fiftieth",
+        "Sixtieth",
+        "Seventieth",
+        "Eightieth",
+        "Ninetieth"
+      ],
+      "join": "-"
+    },
+    "meta_prefixes": [
+      "Draft:",
+      "Note:",
+      "NOTE",
+      "Working note",
+      "TODO"
+    ],
+    "book_defaults": {}
+  },
+  "bs": {
+    "name": "Bosnian",
+    "_number_words": "Cardinal (jedan, dva...) and neuter ordinal agreeing with \"poglavlje\" (prvo, drugo...). Compounds: \"Dvadeset jedan\", \"Dvadeset prvo\".",
+    "number_words": {
+      "ones": [
+        "",
+        "Jedan",
+        "Dva",
+        "Tri",
+        "Četiri",
+        "Pet",
+        "Šest",
+        "Sedam",
+        "Osam",
+        "Devet",
+        "Deset",
+        "Jedanaest",
+        "Dvanaest",
+        "Trinaest",
+        "Četrnaest",
+        "Petnaest",
+        "Šesnaest",
+        "Sedamnaest",
+        "Osamnaest",
+        "Devetnaest"
+      ],
+      "tens": [
+        "",
+        "",
+        "Dvadeset",
+        "Trideset",
+        "Četrdeset",
+        "Pedeset",
+        "Šezdeset",
+        "Sedamdeset",
+        "Osamdeset",
+        "Devedeset"
+      ],
+      "ord_ones": [
+        "",
+        "Prvo",
+        "Drugo",
+        "Treće",
+        "Četvrto",
+        "Peto",
+        "Šesto",
+        "Sedmo",
+        "Osmo",
+        "Deveto",
+        "Deseto",
+        "Jedanaesto",
+        "Dvanaesto",
+        "Trinaesto",
+        "Četrnaesto",
+        "Petnaesto",
+        "Šesnaesto",
+        "Sedamnaesto",
+        "Osamnaesto",
+        "Devetnaesto"
+      ],
+      "ord_tens": [
+        "",
+        "",
+        "Dvadeseto",
+        "Trideseto",
+        "Četrdeseto",
+        "Pedeseto",
+        "Šezdeseto",
+        "Sedamdeseto",
+        "Osamdeseto",
+        "Devedeseto"
+      ],
+      "join": " "
+    },
+    "meta_prefixes": [
+      "Nacrt:",
+      "NAPOMENA",
+      "Skica:"
+    ],
+    "book_defaults": {
+      "number_words": "bs",
+      "chapter_heading": "Poglavlje {num_ordinal_lc}: {title}",
+      "strip_heading_prefixes": [
+        "Chapter",
+        "Poglavlje"
+      ],
+      "back_matter": [
+        [
+          "biljeska-autora.md",
+          "Bilješka autora"
+        ],
+        [
+          "zahvala.md",
+          "Zahvala"
+        ]
+      ]
+    }
+  },
+  "es": {
+    "name": "Spanish",
+    "_number_words": "Cardinals up to veintinueve are single words. Ordinals agree with \"capítulo\" (masculine): primero, segundo... vigésimo primero. Compounds: \"Treinta y uno\", \"Trigésimo primero\". Headings use the lowercase forms: \"Capítulo uno\".",
+    "number_words": {
+      "ones": [
+        "",
+        "Uno",
+        "Dos",
+        "Tres",
+        "Cuatro",
+        "Cinco",
+        "Seis",
+        "Siete",
+        "Ocho",
+        "Nueve",
+        "Diez",
+        "Once",
+        "Doce",
+        "Trece",
+        "Catorce",
+        "Quince",
+        "Dieciséis",
+        "Diecisiete",
+        "Dieciocho",
+        "Diecinueve",
+        "Veinte",
+        "Veintiuno",
+        "Veintidós",
+        "Veintitrés",
+        "Veinticuatro",
+        "Veinticinco",
+        "Veintiséis",
+        "Veintisiete",
+        "Veintiocho",
+        "Veintinueve"
+      ],
+      "tens": [
+        "",
+        "",
+        "Veinte",
+        "Treinta",
+        "Cuarenta",
+        "Cincuenta",
+        "Sesenta",
+        "Setenta",
+        "Ochenta",
+        "Noventa"
+      ],
+      "ord_ones": [
+        "",
+        "Primero",
+        "Segundo",
+        "Tercero",
+        "Cuarto",
+        "Quinto",
+        "Sexto",
+        "Séptimo",
+        "Octavo",
+        "Noveno",
+        "Décimo",
+        "Undécimo",
+        "Duodécimo",
+        "Decimotercero",
+        "Decimocuarto",
+        "Decimoquinto",
+        "Decimosexto",
+        "Decimoséptimo",
+        "Decimoctavo",
+        "Decimonoveno"
+      ],
+      "ord_tens": [
+        "",
+        "",
+        "Vigésimo",
+        "Trigésimo",
+        "Cuadragésimo",
+        "Quincuagésimo",
+        "Sexagésimo",
+        "Septuagésimo",
+        "Octogésimo",
+        "Nonagésimo"
+      ],
+      "join": " y ",
+      "ord_join": " ",
+      "ordinal_tens": "ordinal"
+    },
+    "meta_prefixes": [
+      "Borrador:",
+      "Nota:",
+      "PENDIENTE"
+    ],
+    "book_defaults": {
+      "number_words": "es",
+      "chapter_heading": "Capítulo {num_word_lc}: {title}",
+      "strip_heading_prefixes": [
+        "Chapter",
+        "Capítulo"
+      ],
+      "back_matter": [
+        [
+          "nota-del-autor.md",
+          "Nota del autor"
+        ],
+        [
+          "agradecimientos.md",
+          "Agradecimientos"
+        ]
+      ]
+    }
+  }
+}

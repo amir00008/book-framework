@@ -1,0 +1,79 @@
+{
+  "_about": "This book's settings for the shared tools in book-framework/tools/. Keys starting with _ are notes and are ignored. Every scan here should also be listed in 04-STYLE.md with the round that added it and why.",
+  "framework_version": "1.1.0",
+  "_world": "The shared canon this book stands on, if any: a file in _writer/worlds/ without .md (e.g. \"lisbon-1755\"). Empty = none.",
+  "world": "",
+  "title": "THE KEEPER'S LEDGER",
+  "subtitle": "",
+  "author": "A. Writer",
+  "language": "en",
+  "_parts": "Chapter order. [] = every chapters/NN-*.md in numeric order, no part headings. Otherwise a list of {\"title\": \"PART ONE\" or null, \"chapters\": [1, 2, 3]}. Keep in sync with 03-OUTLINE.md.",
+  "parts": [],
+  "_chapter_heading": "Fields: {num} 4, {num_word} Four, {num_ordinal} Fourth, {num_word_lc} four, {num_ordinal_lc} fourth, {title}. number_words: en | bs.",
+  "chapter_heading": "Chapter {num_word}: {title}",
+  "number_words": "en",
+  "strip_heading_prefixes": [
+    "Chapter"
+  ],
+  "unnumbered_chapters": [],
+  "_front_matter": "Headed sections after the dedication, before part one: [file in front-matter/, heading]. A listed file that does not exist yet is skipped.",
+  "front_matter": [],
+  "_meta_prefixes": "Extra working-note prefixes: a paragraph at the top of a chapter file that starts with one is not printed (added to the built-in list: Nacrt:, Draft:, Note:, NAPOMENA, Working note, TODO, Skica:).",
+  "meta_prefixes": [],
+  "_back_matter": "Placed after the last chapter, in this order, after back-matter/epigraph.md. [file in back-matter/, heading]. A listed file that does not exist yet is skipped.",
+  "back_matter": [
+    [
+      "authors-note.md",
+      "Author's Note"
+    ],
+    [
+      "acknowledgments.md",
+      "Acknowledgments"
+    ]
+  ],
+  "scans": {
+    "banned_strings": [
+      "TODO",
+      "Draft:",
+      "FIXME",
+      "XXX",
+      "[...]",
+      "[…]",
+      "[ ]",
+      "<<",
+      ">>"
+    ],
+    "simile_scan": false,
+    "emdash_policy": "off",
+    "dialogue_mark": "—",
+    "allowed_names": [
+      "Ilse",
+      "Tomas"
+    ],
+    "ngram_scan": true,
+    "_device_patterns": "name: [regex, budget or null]. Counted every compile. Example: \"not-x-but-y\": [\"\\\\bnot [a-z]+,? but\\\\b\", 40]",
+    "device_patterns": {
+      "ledger-closing-line": [
+        "(?m)^\\*[A-Z][^*\\n]+\\*$",
+        null
+      ]
+    },
+    "_ai_tells": "Test 7 candidates from tools/ai_tells.json, by language code, e.g. [\"en\"]. Off until the author turns it on.",
+    "ai_tells": []
+  },
+  "docx": {
+    "_about": "This book's look, only where it differs from the writer's _writer/manuscript-style.json, which in turn overrides standard manuscript format. Keys: font, body_size, h1_size, h2_size, title_size, footnote_size, first_line_indent (twips), line_spacing (240 single, 480 double), justify, dialogue_mark, dialogue_indent, scene_break_markers, scene_break_glyph, page_block_drop."
+  },
+  "returned": {
+    "_about": "Settings for tools/compare_returned.py: what an editor must not quietly change. Send protected_terms WITH the manuscript.",
+    "dialogue_mark": "—",
+    "protected_terms": [],
+    "substitutes": {},
+    "digits_banned": false,
+    "watch_punctuation": [
+      ";",
+      ":"
+    ],
+    "watch_patterns": {}
+  }
+}

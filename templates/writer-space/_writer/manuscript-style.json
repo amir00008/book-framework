@@ -1,0 +1,3 @@
+{
+  "_about": "The writer's manuscript look, for every book. Overrides standard manuscript format (Times New Roman 12pt, double-spaced, 0.5-inch indent, ragged right, # scene break); a book's own docx settings override this. Keys: font, body_size, first_line_indent, line_spacing, justify, dialogue_mark, dialogue_indent, scene_break_markers, scene_break_glyph. Leave it empty to use the standard."
+}

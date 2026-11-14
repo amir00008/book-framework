@@ -1,0 +1,6 @@
+.DS_Store
+~$*
+MANUSCRIPT.prev.md
+library/*
+!library/CONTEXT.md
+_inbox/import-preview/

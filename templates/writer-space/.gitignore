@@ -1,0 +1,15 @@
+# The writer-space repository holds _writer/ and these root files. The
+# framework is its own repository (a clone of the public Book Framework, or a
+# downloaded copy), and each book is its own folder, and its own repository if
+# the writer wants one. So both are ignored here.
+book-framework/
+books/*
+!books/CONTEXT.md
+!books/LIBRARY.md
+
+# per computer: when the framework update check last looked
+.framework-check.json
+
+.DS_Store
+~$*
+node_modules/

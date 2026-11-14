@@ -1,0 +1,135 @@
+{
+  "_about": "Countable AI-writing tells for Test 7 (templates/forms/manuscript-tests.md). Pattern families adapted from blader/humanizer (MIT), which draws on Wikipedia's 'Signs of AI writing'. These are candidates for a human to judge against the book's 04-STYLE.md, never automatic fixes: a refrain, a deliberate triad or a period voice can match on purpose. 'strong' = worth a look on a single sighting; 'weak' = matters only in clusters. Add a language by adding a key; enable it per book in book.config.json scans.ai_tells.",
+  "en": [
+    {
+      "id": "A1",
+      "strength": "strong",
+      "name": "not X but Y / it's not X, it's Y",
+      "pattern": "\\b(not (just|only|merely|simply) [^.;!?]{1,60}?,? but\\b|(it|this|that)'?s not [^.;!?]{1,40}?[,;—-] (it|this|that)'?s\\b|isn'?t (about|just) [^.;!?]{1,40}?[,;—-] (it|this)'?s\\b)"
+    },
+    {
+      "id": "A2",
+      "strength": "strong",
+      "name": "It was not X. It was Y. (correction across two sentences)",
+      "pattern": "\\b(was|were|is|are) not [^.;!?]{1,60}\\. (it|they|he|she|this|that) (was|were|is|are)\\b"
+    },
+    {
+      "id": "A3",
+      "strength": "strong",
+      "name": "sayings that sound deep",
+      "pattern": "\\b(and (that|this) (is|was) (the|what) (point|thing|truth)|sometimes the (hardest|smallest|quietest)|in the end, (it|we|they) (was|were|is|are) (all|never|always))\\b"
+    },
+    {
+      "id": "A4",
+      "strength": "strong",
+      "name": "staged run-up before the point",
+      "pattern": "\\b(here'?s the thing|the truth is|the reality is|what (no one|nobody) tells you|let me be clear|make no mistake)\\b"
+    },
+    {
+      "id": "C12",
+      "strength": "weak",
+      "name": "overused AI words",
+      "pattern": "\\b(delve[sd]?|delving|tapestry|testament to|intricate|pivotal|underscor(e|es|ed|ing)|showcas(e|es|ed|ing)|vibrant|nestled|realm|embark(ed|s)? on|multifaceted|ever-evolving|seamless(ly)?|meticulous(ly)?|navigat(e|ing) the (complexities|landscape)|resonat(e|es|ed) (deeply|with)|a rich (tapestry|blend)|in the heart of)\\b"
+    },
+    {
+      "id": "C13",
+      "strength": "weak",
+      "name": "inflated significance",
+      "pattern": "\\b(plays? a (crucial|pivotal|vital|key|significant) role|stands? as a (testament|symbol|reminder)|serves? as a (testament|reminder|symbol)|marks? a (pivotal|significant|turning) (moment|point)|forever changed|indelible (mark|imprint))\\b"
+    },
+    {
+      "id": "C16",
+      "strength": "weak",
+      "name": "sales language",
+      "pattern": "\\b(unlock|elevate|game-?changer|cutting-edge|world-class|unparalleled|breathtaking|must-read|unforgettable journey)\\b"
+    },
+    {
+      "id": "C17",
+      "strength": "weak",
+      "name": "borrowed authority",
+      "pattern": "\\b(experts (agree|say)|studies (show|suggest)|it is (widely|generally) (known|accepted)|many (believe|argue) that)\\b"
+    },
+    {
+      "id": "E22",
+      "strength": "strong",
+      "name": "chatbot residue",
+      "pattern": "\\b(i hope this helps|certainly!|great question|as an ai|let me know if|feel free to|in conclusion|it is (important|worth) (to note|noting))\\b"
+    },
+    {
+      "id": "E25",
+      "strength": "weak",
+      "name": "writing about the text instead of its subject",
+      "pattern": "\\b(this (chapter|section|book|essay) (explores|examines|delves|will (explore|show))|as we (will see|have seen) in this)\\b"
+    }
+  ],
+  "bs": [
+    {
+      "id": "A1",
+      "strength": "strong",
+      "name": "ne X, nego/već Y",
+      "pattern": "\\b(ne samo [^.;!?]{1,60}?,? (nego|već) i\\b|(to )?nije [^.;!?]{1,40}?[,;—-] (nego|već) (je|su)?\\b|nije (bila|bilo|bio) riječ o [^.;!?]{1,40}?[,;—-] (nego|već)\\b)"
+    },
+    {
+      "id": "A4",
+      "strength": "strong",
+      "name": "najava prije poente",
+      "pattern": "\\b(istina je (da|ovo)|evo u čemu je stvar|ono što (niko|nitko) ne kaže|budimo jasni)\\b"
+    },
+    {
+      "id": "C12",
+      "strength": "weak",
+      "name": "pretjerano korištene AI riječi",
+      "pattern": "\\b(tapiserij\\w*|svjedočanstv\\w* o|zadivljujuć\\w*|neizbrisiv\\w* (trag|pečat)|bogat\\w* mozaik|duboko ukorijenjen\\w*|u srcu (grada|čaršije|mahale))\\b"
+    },
+    {
+      "id": "C13",
+      "strength": "weak",
+      "name": "napuhan značaj",
+      "pattern": "\\b(igra(ju)? (ključnu|presudnu|važnu) ulogu|predstavlja (prekretnicu|svjedočanstvo)|stoji kao (simbol|podsjetnik|svjedočanstvo)|zauvijek (promijeni|obilježi)\\w*)\\b"
+    },
+    {
+      "id": "E22",
+      "strength": "strong",
+      "name": "ostaci razgovora s asistentom",
+      "pattern": "\\b(nadam se da (ovo|je ovo) pomaže|važno je napomenuti|vrijedi napomenuti|u konačnici,|zaključno,|slobodno (pitajte|javite))"
+    }
+  ],
+  "es": [
+    {
+      "id": "A1",
+      "strength": "strong",
+      "name": "no es X, sino Y / no solo X, sino también Y",
+      "pattern": "\\b(no (solo|sólo|solamente|simplemente) [^.;!?]{1,60}?,? sino( también| que)?\\b|no (es|era|fue|se trata de) [^.;!?]{1,40}?[,;—-] (es|era|fue|se trata de)\\b|no (es|era|fue) [^.;!?]{1,40}?,? sino\\b)"
+    },
+    {
+      "id": "A2",
+      "strength": "strong",
+      "name": "No era X. Era Y. (corrección en dos frases)",
+      "pattern": "\\bno (era|es|fue|eran|son|fueron) [^.;!?]{1,60}\\. (era|es|fue|eran|son|fueron)\\b"
+    },
+    {
+      "id": "A4",
+      "strength": "strong",
+      "name": "anuncio antes de la idea",
+      "pattern": "\\b(la verdad es que|la realidad es que|esto es lo que nadie te dice|lo que nadie te cuenta|seamos claros|no nos engañemos)\\b"
+    },
+    {
+      "id": "C12",
+      "strength": "weak",
+      "name": "palabras de IA sobreusadas",
+      "pattern": "\\b(sumerg(irse|e|en) en|adentrarse en|tapiz|un testimonio de|en el corazón de|rico mosaico|intrincad[oa]s?|multifacétic[oa]s?|vibrante|crucial|fundamental para|navegar (las complejidades|el panorama)|resuena profundamente)\\b"
+    },
+    {
+      "id": "C13",
+      "strength": "weak",
+      "name": "importancia inflada",
+      "pattern": "\\b(desempeña(n)? un papel (crucial|fundamental|clave|vital)|juega(n)? un papel (crucial|fundamental|clave|vital)|se erige como (símbolo|testimonio)|sirve como (recordatorio|testimonio)|marca(ndo)? un (antes y un después|punto de inflexión)|huella imborrable|cambió para siempre)\\b"
+    },
+    {
+      "id": "E22",
+      "strength": "strong",
+      "name": "restos de conversación con un asistente",
+      "pattern": "\\b(espero que (esto|te) (ayude|sirva)|es importante (destacar|señalar|mencionar)|cabe (destacar|señalar|mencionar)|en conclusión,|no dudes en (preguntar|consultar))"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "book-framework",
+  "private": true,
+  "description": "Build MANUSCRIPT.docx from a book's MANUSCRIPT.md (tools/make_docx.js)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "docx": "^8.5.0"
+  }
+}

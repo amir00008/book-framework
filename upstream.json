@@ -1,0 +1,6 @@
+{
+  "_about": "Where this framework comes from. tools/check_update.py reads it to learn whether a newer version exists. A fork changes these three URLs to its own.",
+  "repository": "https://github.com/amir00008/book-framework",
+  "version_url": "https://raw.githubusercontent.com/amir00008/book-framework/main/VERSION",
+  "changelog_url": "https://github.com/amir00008/book-framework/blob/main/CHANGELOG.md"
+}
