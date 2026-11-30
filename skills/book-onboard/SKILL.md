@@ -3,13 +3,13 @@ name: book-onboard
 description: Start a book in a Book Framework writer-space: create its folder, bring in existing material or a whole manuscript, interview the writer, and write the numbered files so drafting can begin. Use when the user says "start a new book", "new book", "onboard this book", "set up this book", "bring in my manuscript", "split my manuscript into chapters", "migrate my book into the framework", "empty the inbox", or when a book folder's numbered files (01-VISION.md, 03-OUTLINE.md, 04-STYLE.md) are still unfilled templates.
 ---
 
-# Book onboarding (skill 1.2.0)
+# Book onboarding (skill 1.3.0)
 
 You are setting up one book so the book-writing skill can run it. Onboarding is finished when the writer can draft (or keep drafting) and any new session can tell where the book stands from the writer-space `AGENTS.md`, the book's `AGENTS.md`, and two more reads.
 
 Read first: the writer-space `AGENTS.md`, `_writer/author.md`, `book-framework/process/AI-COLLABORATION.md`, and the phase table of `book-framework/process/BOOK-WORKFLOW.md`. The contract applies here too: the author decides, you extract and record, nothing is deleted. No writer-space yet (no `_writer/` beside `book-framework/`)? Run the writer-space-onboard skill first.
 
-**The framework's files are the authority.** This skill was written for framework 1.1.0. Compare the version line above with the one in `book-framework/skills/book-onboard/SKILL.md`. If that copy is newer, the installed skill is out of date. Tell the writer once (`book-framework/README.md`, "Keeping up to date") and follow that copy wherever the two differ. Likewise, if `book-framework/VERSION` is newer than 1.1.0, or any file in `book-framework/` disagrees with this skill, the file wins. Read the CHANGELOG entries after 1.1.0 before relying on anything below.
+**The framework's files are the authority.** This skill was written for framework 1.2.0. Compare the version line above with the one in `book-framework/skills/book-onboard/SKILL.md`. If that copy is newer, the installed skill is out of date. Tell the writer once (`book-framework/README.md`, "Keeping up to date") and follow that copy wherever the two differ. Likewise, if `book-framework/VERSION` is newer than 1.2.0, or any file in `book-framework/` disagrees with this skill, the file wins. Read the CHANGELOG entries after 1.2.0 before relying on anything below.
 
 **Where files go.** Everything this skill makes is saved inside the book's own folder, in the place its `CONTEXT.md` names, as rule 20 of `book-framework/process/AI-COLLABORATION.md` requires. Never at the writer-space root, in another book, or in an app's default output folder.
 
@@ -96,7 +96,7 @@ Rules for the interview:
 
 - `book.config.json`: title, subtitle, author, world, parts, chapter heading, front matter (headed sections before part one), back matter, extra working-note prefixes (`meta_prefixes`), scans, docx look (a `running_header` for submission copies), protected terms. The template's `_` notes explain each key.
 - The book's `AGENTS.md`: anything the writer says applies to this book only goes under "This book's standing orders", dated.
-- Version control per `_writer/author.md` Defaults. If git: `git init` in the book folder, first commit `start: <title> onboarded from framework <version>`. Ask before running git if the writer commits themselves.
+- Version control per `_writer/author.md` Defaults. If git: `git init` in the book folder, set its commit name, email and `pull.rebase` (`book-framework/process/GITHUB-SETUP.md`, section 1, the same as the writer-space), first commit `start: <title> onboarded from framework <version>`. Ask before running git if the writer commits themselves.
 - Run `python3 book-framework/tools/compile.py books/<slug>` even with one chapter, so the writer sees the machine work.
 
 ## Step 5: walk test

@@ -216,7 +216,7 @@ python3 book-framework/tools/compare_returned.py <book> <returned file>
 2. The book gets a row in `_writer/author.md`, and `book.config.json` is filled from the writer's defaults there.
 3. Put everything you already have into the book's `_inbox/`: notes, a dictated brain dump, draft chapters, research, an old manuscript. Unsorted is the expected state.
 4. Say **"onboard this book"** (the book-onboard skill), or work Phases 1 to 5 by hand. Onboarding empties `_inbox/`, interviews you, writes the numbered files as you answer, runs a first compile, and stops at a walk test.
-5. If the book uses git: first commit `start: <title> onboarded from framework <version>`. Private remote if you want one (`GITHUB-SETUP.md`).
+5. If the book uses git: set its commit name, email and `pull.rebase` (`GITHUB-SETUP.md`, section 1), then first commit `start: <title> onboarded from framework <version>`. Private remote if you want one (`GITHUB-SETUP.md`).
 6. In the Claude app: a project for the book, the writer-space folder linked, and one line of instructions: `Book: books/<slug>. Read books/<slug>/AGENTS.md after the root.`
 7. Then Phase 6, and the loop.
 

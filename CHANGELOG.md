@@ -5,14 +5,17 @@ Each version says what changed, what an existing book must do about it, and what
 ## 1.2.0 (unreleased)
 
 - **Writer-space README.** Since 1.1.0 the root `AGENTS.md` and `compile.py` have listed `README.md` as part of the writer-space, but nothing created one. New `templates/writer-space/README.md`, for people rather than assistants: what the writer-space repository holds, what it leaves out, how to set it up on a new computer, and how to work in it. `init_writer_space.py` creates it, the writer-space `CONTEXT.md` lists it, and the smoke test checks it.
-- **Skills.** writer-space-onboard 1.3.0 creates the README, fills in the writer's name and repository URL, and checks it in the walk test. Re-upload it. The other three skills are unchanged.
+- **Line endings.** New `.gitattributes` (`* text=auto`, binary formats marked) in the framework repository, `templates/writer-space/` and `templates/book/`, so `init_writer_space.py` and `new_book.py` create it. Git stores one form and gives each computer its own, so a file nobody changed no longer shows as changed when a writer-space moves between Windows, macOS and Linux, or an assistant works on it from another system. The smoke test checks both.
+- **Git on two computers.** `process/GITHUB-SETUP.md` now sets the commit name and email in each repository before its first commit, with GitHub's private noreply address, so no work or personal address lands in a book's history. It also sets `pull.rebase true`, so a pull on the second computer replays local commits instead of adding a merge commit. New pitfalls: line endings in a repository made before 1.2.0, and a commit with the wrong address. `BOOK-WORKFLOW.md` (onboarding, step 5) points to it.
+- **Skills.** writer-space-onboard 1.3.0 creates the README and fills in the writer's name and repository URL, sets the commit identity when it starts git, and checks both new root files in the walk test. book-onboard 1.3.0 sets the commit identity when it starts a book's git. Re-upload both. book-writing and writer-profile are unchanged.
 
-**What a book must do:** nothing.
+**What a book must do:** nothing for the manuscript, every build stays byte-identical. If the book uses git, copy `templates/book/.gitattributes` into it, run `git add --renormalize .` inside it, and commit `framework: line endings`. Then set its commit name, email and `pull.rebase` as in `GITHUB-SETUP.md`, section 1, in every clone of it.
 
 **What an existing writer-space must do:**
-1. Run `python3 book-framework/tools/init_writer_space.py`. It adds `README.md` if you have none and overwrites nothing. Replace its two placeholders (your name, your repository URL), or keep the README you already have.
-2. Optionally copy the `README.md` line from `templates/writer-space/CONTEXT.md` into your root `CONTEXT.md`.
-3. Re-upload the writer-space-onboard skill.
+1. Run `python3 book-framework/tools/init_writer_space.py`. It adds `README.md` and `.gitattributes` if they are missing and overwrites nothing. Replace the README's two placeholders (your name, your repository URL), or keep the README you already have.
+2. If the writer-space uses git: `git add --renormalize .`, commit, and set its commit name, email and `pull.rebase` in every clone (`GITHUB-SETUP.md`, section 1).
+3. Optionally copy the `README.md` line from `templates/writer-space/CONTEXT.md` into your root `CONTEXT.md`.
+4. Re-upload the writer-space-onboard and book-onboard skills.
 
 ## 1.1.0 (2026-11-13)
 

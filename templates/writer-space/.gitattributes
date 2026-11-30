@@ -1,0 +1,12 @@
+# Line endings: git stores one form (LF) and gives each computer its own,
+# so a file nobody changed never shows as changed on Windows, macOS or Linux.
+* text=auto
+
+# Binary formats, never converted.
+*.docx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+*.skill binary

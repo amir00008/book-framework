@@ -71,7 +71,7 @@ py = sys.executable
 try:
     # writer-space
     code, out = run([py, "book-framework/tools/init_writer_space.py"], ws)
-    expected = ["AGENTS.md", "CLAUDE.md", "GEMINI.md", "CONTEXT.md", "README.md", ".gitignore", "_writer/author.md",
+    expected = ["AGENTS.md", "CLAUDE.md", "GEMINI.md", "CONTEXT.md", "README.md", ".gitignore", ".gitattributes", "_writer/author.md",
                 "_writer/manuscript-style.json", "books/CONTEXT.md"]
     missing = [p for p in expected if not os.path.exists(os.path.join(ws, p))]
     check("writer-space: init creates root, _writer/, books/", code == 0 and not missing, ", ".join(missing) or out)
@@ -81,7 +81,8 @@ try:
     # new books
     code, out = run([py, "book-framework/tools/new_book.py", "demo", "--title", "Demo Book", "--author", "A. Writer"], ws)
     book = os.path.join(ws, "books", "demo")
-    check("new book (en)", code == 0 and os.path.isfile(os.path.join(book, "book.config.json")), out)
+    check("new book (en)", code == 0 and os.path.isfile(os.path.join(book, "book.config.json"))
+          and os.path.isfile(os.path.join(book, ".gitattributes")), out)
     code, out = run([py, "book-framework/tools/new_book.py", "demo-bs", "--title", "Knjiga", "--language", "bs"], ws)
     cfg = json.load(open(os.path.join(ws, "books", "demo-bs", "book.config.json"), encoding="utf-8"))
     check("new book (bs): defaults from languages.json",
