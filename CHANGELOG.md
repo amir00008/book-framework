@@ -2,6 +2,18 @@
 
 Each version says what changed, what an existing book must do about it, and what an existing writer-space must do. A book records the version it was last checked against in `book.config.json` (`framework_version`), and `compile.py` notes when that is behind.
 
+## 1.2.0 (unreleased)
+
+- **Writer-space README.** Since 1.1.0 the root `AGENTS.md` and `compile.py` have listed `README.md` as part of the writer-space, but nothing created one. New `templates/writer-space/README.md`, for people rather than assistants: what the writer-space repository holds, what it leaves out, how to set it up on a new computer, and how to work in it. `init_writer_space.py` creates it, the writer-space `CONTEXT.md` lists it, and the smoke test checks it.
+- **Skills.** writer-space-onboard 1.3.0 creates the README, fills in the writer's name and repository URL, and checks it in the walk test. Re-upload it. The other three skills are unchanged.
+
+**What a book must do:** nothing.
+
+**What an existing writer-space must do:**
+1. Run `python3 book-framework/tools/init_writer_space.py`. It adds `README.md` if you have none and overwrites nothing. Replace its two placeholders (your name, your repository URL), or keep the README you already have.
+2. Optionally copy the `README.md` line from `templates/writer-space/CONTEXT.md` into your root `CONTEXT.md`.
+3. Re-upload the writer-space-onboard skill.
+
 ## 1.1.0 (2026-11-13)
 
 The first public release. The framework now lives in its own repository, and a writer-space takes it as a clone (or a downloaded copy) inside `book-framework/`.

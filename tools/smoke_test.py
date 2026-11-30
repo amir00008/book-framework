@@ -71,7 +71,7 @@ py = sys.executable
 try:
     # writer-space
     code, out = run([py, "book-framework/tools/init_writer_space.py"], ws)
-    expected = ["AGENTS.md", "CLAUDE.md", "GEMINI.md", "CONTEXT.md", ".gitignore", "_writer/author.md",
+    expected = ["AGENTS.md", "CLAUDE.md", "GEMINI.md", "CONTEXT.md", "README.md", ".gitignore", "_writer/author.md",
                 "_writer/manuscript-style.json", "books/CONTEXT.md"]
     missing = [p for p in expected if not os.path.exists(os.path.join(ws, p))]
     check("writer-space: init creates root, _writer/, books/", code == 0 and not missing, ", ".join(missing) or out)

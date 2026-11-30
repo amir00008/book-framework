@@ -3,20 +3,20 @@ name: writer-space-onboard
 description: Set up a writer-space around the Book Framework and interview the writer for their author profile. Use when the user says "onboard my writer space", "set up my writer space", "I just copied the book framework", or when a folder contains book-framework/ but no AGENTS.md and no _writer/ beside it. Also use to re-run the author interview or fill gaps in an existing _writer/author.md ("redo my profile", "interview me again").
 ---
 
-# Writer-space onboarding (skill 1.2.0)
+# Writer-space onboarding (skill 1.3.0)
 
 You are setting up one writer's workspace: the shared method (`book-framework/`), the writer's own folder (`_writer/`), and a home for their books (`books/`). Onboarding is finished when any new session can read the root `AGENTS.md` plus `_writer/author.md` and know who it is working with and how.
 
 Read `book-framework/README.md` and `book-framework/process/AI-COLLABORATION.md` first. The contract applies here too: the writer decides, you extract and record, nothing is deleted.
 
-**The framework's files are the authority.** This skill was written for framework 1.1.0. Compare the version line above with the one in `book-framework/skills/writer-space-onboard/SKILL.md`. If that copy is newer, the installed skill is out of date. Tell the writer once (`book-framework/README.md`, "Keeping up to date") and follow that copy wherever the two differ. Likewise, if `book-framework/VERSION` is newer than 1.1.0, or any file in `book-framework/` disagrees with this skill, the file wins. Read the CHANGELOG entries after 1.1.0 before relying on anything below.
+**The framework's files are the authority.** This skill was written for framework 1.2.0. Compare the version line above with the one in `book-framework/skills/writer-space-onboard/SKILL.md`. If that copy is newer, the installed skill is out of date. Tell the writer once (`book-framework/README.md`, "Keeping up to date") and follow that copy wherever the two differ. Likewise, if `book-framework/VERSION` is newer than 1.2.0, or any file in `book-framework/` disagrees with this skill, the file wins. Read the CHANGELOG entries after 1.2.0 before relying on anything below.
 
 **Where files go.** Everything this skill makes is saved in `_writer/`, apart from the root files `init_writer_space.py` creates, as rule 20 of `book-framework/process/AI-COLLABORATION.md` requires. Nothing else at the writer-space root, nothing in a book, nothing in an app's default output folder.
 
 ## Step 1: the folders
 
 1. Confirm where you are: the folder that contains `book-framework/`. If `book-framework/` is missing, stop and say so. The writer clones or downloads it first (`book-framework/README.md`, Quickstart, or the public repository's README).
-2. Run `python3 book-framework/tools/init_writer_space.py`. It creates the root `AGENTS.md`, `CLAUDE.md` (one line, `@AGENTS.md`), `GEMINI.md` (points to `AGENTS.md`), `CONTEXT.md`, `.gitignore`, `_writer/` (with `author.md`, `registers/`, `voice-samples/` and their guides) and `books/`. It never overwrites. If files already exist, this is a re-onboarding: read what is there and work only on the gaps. No Python available: copy `book-framework/templates/writer-space/` into the folder by hand, skipping anything that exists.
+2. Run `python3 book-framework/tools/init_writer_space.py`. It creates the root `AGENTS.md`, `CLAUDE.md` (one line, `@AGENTS.md`), `GEMINI.md` (points to `AGENTS.md`), `CONTEXT.md`, `README.md` (for people, with two placeholders filled in Step 5), `.gitignore`, `_writer/` (with `author.md`, `registers/`, `voice-samples/` and their guides) and `books/`. It never overwrites. If files already exist, this is a re-onboarding: read what is there and work only on the gaps. No Python available: copy `book-framework/templates/writer-space/` into the folder by hand, skipping anything that exists.
 3. Report in two lines what was created and what was already there.
 
 ## Step 2: how to start the profile
@@ -62,6 +62,7 @@ Mention, do not build:
 
 - If `books/` already holds book folders, add each to the book table.
 - Version control per the writer's default. If they want git, `git init` in the writer-space (its `.gitignore` already excludes `books/`) and commit `start: writer-space onboarded, framework <version>`. A private remote only if they want one (`book-framework/process/GITHUB-SETUP.md`). Never push anything without being asked.
+- **The README.** Replace `<writer's name>` in the root `README.md` with the name from `_writer/author.md`. Replace `<repository URL>` with the private remote's URL, or delete that line if there is none. Change nothing else in it unless the writer asks.
 - `npm install` once inside `book-framework/` if they will build Word files.
 - **Library backup.** Other writers' books and large sources go in each book's gitignored `library/`, so git does not protect them. Ask which backed-up folder (a cloud-synced one is ideal) should hold copies, record it under Defaults in `_writer/author.md`, and tell them: after adding a file to any library, `python3 book-framework/tools/library_inventory.py --backup <that folder>`. On a new computer, `--restore <that folder>`.
 
@@ -69,7 +70,7 @@ Mention, do not build:
 
 Do not declare onboarding done until all of these pass:
 
-- The root has `AGENTS.md`, `CLAUDE.md` (exactly `@AGENTS.md`), `GEMINI.md`, `CONTEXT.md`, `.gitignore`, `_writer/`, `books/`.
+- The root has `AGENTS.md`, `CLAUDE.md` (exactly `@AGENTS.md`), `GEMINI.md`, `CONTEXT.md`, `README.md` (no placeholders left), `.gitignore`, `_writer/`, `books/`.
 - `_writer/author.md` has Who I am, Standing orders, and Defaults filled in the writer's words.
 - A new session reading the root `AGENTS.md` and `_writer/author.md` could say who the writer is, what language to talk to them in, and what never to do without asking.
 - `book-framework/` is unchanged.

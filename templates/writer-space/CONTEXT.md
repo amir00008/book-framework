@@ -3,6 +3,7 @@
 One writer, many books, one method.
 
 - `AGENTS.md` (with `CLAUDE.md` and `GEMINI.md`, which only point to it) routes any AI assistant: session start, scope rules, read order, commands.
+- `README.md` is for people: what this writer-space holds, what it leaves out, and how to set it up on a new computer. It is also the page a private repository shows.
 - `book-framework/` is the method, identical for every writer who uses it. It is a copy of the public Book Framework (a `git clone`, or a downloaded folder) and is replaced by a newer version without touching a book or the writer's files.
 - `_writer/` is the only personal folder: who the writer is, how they write, what they have learned. It travels from book to book and grows as they work.
 - `books/` holds the books, one folder each.

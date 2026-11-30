@@ -5,8 +5,8 @@ init_writer_space.py: set up the writer-space around this framework.
     python3 book-framework/tools/init_writer_space.py
 
 Run once, from the folder that contains book-framework/. Copies
-templates/writer-space/ into that folder: AGENTS.md, CLAUDE.md, CONTEXT.md,
-.gitignore, _writer/ and books/. Never overwrites a file that already exists;
+templates/writer-space/ into that folder: AGENTS.md, CLAUDE.md, GEMINI.md,
+CONTEXT.md, README.md, .gitignore, _writer/ and books/. Never overwrites a file that already exists;
 reports what it created and what it left alone. The interview that fills
 _writer/author.md is the writer-space-onboard skill's job, not this script's.
 """
