@@ -37,5 +37,9 @@ print(f"writer-space: {SPACE}")
 print("created:", *(created or ["(nothing)"]), sep="\n  ")
 if kept:
     print("left as they were (already existed):", *kept, sep="\n  ")
-print("Next: open this folder with your AI assistant and say \"onboard my writer space\".")
-print("The writer-space-onboard interview fills _writer/author.md. No AI? Read AGENTS.md here.")
+if created:
+    print("Next: open this folder with your AI assistant and say \"onboard my writer space\".")
+    print("The writer-space-onboard interview fills _writer/author.md. No AI? Read AGENTS.md here.")
+else:
+    print("Nothing to add. Every file the framework provides is already here.")
+    print("To redo or fill in the author profile, ask your AI assistant to \"interview me again\".")

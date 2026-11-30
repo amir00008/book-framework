@@ -74,7 +74,7 @@ Afterwards, `git pull` in the writer-space brings your profile, `git pull` in `b
 - **Line endings.** Windows ends lines differently from macOS and Linux. The `.gitattributes` in the writer-space and in each book (`* text=auto`) lets git store one form and hand each computer its own, so a file nobody changed never shows as changed. A repository made before framework 1.2.0 that shows every file as modified after a move between computers: copy `.gitattributes` from `book-framework/templates/writer-space/` (or `templates/book/`), run `git add --renormalize .`, and commit. Only line endings change.
 - **Wrong address in a commit.** If a commit that is not pushed yet carries the wrong email, `git commit --amend --reset-author --no-edit` after fixing `user.email`. Once pushed, leave it, or ask for help: rewriting pushed history needs a force push.
 - Branch named `master` instead of `main`? `git branch -M main`, then push again.
-- Windows: run the tools with `python` instead of `python3` if that is how Python is installed. Paths inside the framework use forward slashes and work on both.
+- Windows: run the tools with `py` in place of `python3` (`README.md`, Quickstart). Paths inside the framework use forward slashes and work on both.
 - **Stale `.git` lock files.** Symptom: every commit fails with `fatal: cannot lock ref 'HEAD': Unable to create '.../.git/HEAD.lock': File exists`. Cause: a git operation was interrupted, or an assistant working through a bridge that cannot delete files left the lock behind. Nothing commits until you clear it:
 
   ```bash

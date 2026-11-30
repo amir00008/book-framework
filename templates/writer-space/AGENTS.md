@@ -69,3 +69,5 @@ python3 book-framework/tools/check_update.py                            # is the
 ```
 
 `npm install` once inside `book-framework/` before the first docx build. The full list is in `book-framework/tools/CONTEXT.md`.
+
+**On Windows,** run every command here, including the update check at session start, with `py` in place of `python3`. There, `python3` usually opens the Microsoft Store. If neither `py --version` nor `python --version` prints a version, Python is missing. Tell the writer once and point to the Quickstart in `book-framework/README.md`.

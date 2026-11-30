@@ -18,6 +18,8 @@ Pisci kojima treba dokaz o tome kako je knjiga nastala mogu raditi u **režimu d
 
 Treba vam AI asistent koji može čitati i pisati fajlove u folderu (Claude s pristupom folderu, Claude Code, Codex, Cursor, Gemini CLI ili slično), Python 3.8 ili noviji i Node.js 16 ili noviji za izvoz u Word. Git nije obavezan.
 
+**Na Windowsu** komande počinjite s `py` umjesto `python3`. Tamo `python3` obično ne pokreće Python, nego otvara Microsoft Store. Ako `py --version` ne ispiše verziju, Python nije instaliran. Instalirajte ga s python.org (označite „Add python.exe to PATH”) ili komandom `winget install Python.Python.3.12`, pa otvorite novi terminal.
+
 **1. Napravite svoj writer-space i stavite okvir u njega.** Napravite prazan folder `writer-space` gdje god želite (u Finderu, File Exploreru ili terminalu), pa u njega stavite okvir kao `book-framework`:
 
 ```bash
@@ -113,7 +115,7 @@ python3 book-framework/tools/compile.py books/<slug>  # chapters/ -> MANUSCRIPT.
 node book-framework/tools/make_docx.js books/<slug>   # MANUSCRIPT.md -> MANUSCRIPT.docx
 ```
 
-Sve postavke su u `book.config.json` knjige. Puni popis alata je u `tools/CONTEXT.md`. Na Windowsu koristite `python` ako je Python tako instaliran.
+Sve postavke su u `book.config.json` knjige. Puni popis alata je u `tools/CONTEXT.md`. Na Windowsu koristite `py` umjesto `python3` (vidi Brzi početak).
 
 ## Jezici
 

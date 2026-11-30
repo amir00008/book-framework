@@ -3,6 +3,7 @@
 Scripts shared by every book. Run from the writer-space root, with the book's path. Or from inside a book, with no path. They read the book's `book.config.json` and are never edited for one book: a book-only script goes in that book's `scripts/`.
 
 ```bash
+# On Windows, py in place of python3 (README.md, Quickstart).
 # books
 python3 book-framework/tools/new_book.py <slug> --title "Working Title"   # create books/<slug>/
 python3 book-framework/tools/compile.py books/<slug>                     # chapters -> MANUSCRIPT.md + scans

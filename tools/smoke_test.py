@@ -76,7 +76,7 @@ try:
     missing = [p for p in expected if not os.path.exists(os.path.join(ws, p))]
     check("writer-space: init creates root, _writer/, books/", code == 0 and not missing, ", ".join(missing) or out)
     code, out = run([py, "book-framework/tools/init_writer_space.py"], ws)
-    check("writer-space: a second init overwrites nothing", code == 0 and "left as they were" in out, out)
+    check("writer-space: a second init overwrites nothing", code == 0 and "left as they were" in out and "Nothing to add" in out, out)
 
     # new books
     code, out = run([py, "book-framework/tools/new_book.py", "demo", "--title", "Demo Book", "--author", "A. Writer"], ws)

@@ -18,6 +18,8 @@ Want to see a book after one round first? Open [`examples/the-keepers-ledger/`](
 
 You need an AI assistant that can read and write files in a folder (Claude with folder access, Claude Code, Codex, Cursor, Gemini CLI, or similar), Python 3.8 or newer, and Node.js 16 or newer for the Word export. Git is optional.
 
+**On Windows,** start each command with `py` instead of `python3`. There, `python3` usually opens the Microsoft Store instead of running Python. If `py --version` prints no version, Python is not installed. Install it from python.org (tick "Add python.exe to PATH") or with `winget install Python.Python.3.12`, then open a new terminal.
+
 **1. Make your writer-space and put the framework inside it.** Create an empty folder called `writer-space` anywhere you like (in Finder, File Explorer, or the terminal), then put the framework inside it as `book-framework`:
 
 ```bash
@@ -113,7 +115,7 @@ python3 book-framework/tools/compile.py books/<slug>  # chapters/ -> MANUSCRIPT.
 node book-framework/tools/make_docx.js books/<slug>   # MANUSCRIPT.md -> MANUSCRIPT.docx
 ```
 
-Every setting is in the book's `book.config.json`. The full tool list is in `tools/CONTEXT.md`. On Windows, use `python` if that is how Python is installed.
+Every setting is in the book's `book.config.json`. The full tool list is in `tools/CONTEXT.md`. On Windows, use `py` in place of `python3` (see Quickstart).
 
 ## Languages
 
