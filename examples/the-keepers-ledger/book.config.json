@@ -1,6 +1,6 @@
 {
   "_about": "This book's settings for the shared tools in book-framework/tools/. Keys starting with _ are notes and are ignored. Every scan here should also be listed in 04-STYLE.md with the round that added it and why.",
-  "framework_version": "1.1.0",
+  "framework_version": "1.2.0",
   "_world": "The shared canon this book stands on, if any: a file in _writer/worlds/ without .md (e.g. \"lisbon-1755\"). Empty = none.",
   "world": "",
   "title": "THE KEEPER'S LEDGER",

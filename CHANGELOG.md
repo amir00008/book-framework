@@ -2,7 +2,7 @@
 
 Each version says what changed, what an existing book must do about it, and what an existing writer-space must do. A book records the version it was last checked against in `book.config.json` (`framework_version`), and `compile.py` notes when that is behind.
 
-## 1.2.0 (unreleased)
+## 1.2.0 (2026-11-30)
 
 - **Writer-space README.** Since 1.1.0 the root `AGENTS.md` and `compile.py` have listed `README.md` as part of the writer-space, but nothing created one. New `templates/writer-space/README.md`, for people rather than assistants: what the writer-space repository holds, what it leaves out, how to set it up on a new computer, and how to work in it. `init_writer_space.py` creates it, the writer-space `CONTEXT.md` lists it, and the smoke test checks it.
 - **Line endings.** New `.gitattributes` (`* text=auto`, binary formats marked) in the framework repository, `templates/writer-space/` and `templates/book/`, so `init_writer_space.py` and `new_book.py` create it. Git stores one form and gives each computer its own, so a file nobody changed no longer shows as changed when a writer-space moves between Windows, macOS and Linux, or an assistant works on it from another system. The smoke test checks both.
@@ -15,7 +15,7 @@ Each version says what changed, what an existing book must do about it, and what
 **What a book must do:** nothing for the manuscript, every build stays byte-identical. If the book uses git, copy `templates/book/.gitattributes` into it, run `git add --renormalize .` inside it, and commit `framework: line endings`. Then set its commit name, email and `pull.rebase` as in `GITHUB-SETUP.md`, section 1, in every clone of it.
 
 **What an existing writer-space must do:**
-1. Run `python3 book-framework/tools/init_writer_space.py`. It adds `README.md` and `.gitattributes` if they are missing and overwrites nothing. Replace the README's two placeholders (your name, your repository URL), or keep the README you already have.
+1. Run `python3 book-framework/tools/init_writer_space.py` (`py` in place of `python3` on Windows). It adds `README.md` and `.gitattributes` if they are missing and overwrites nothing. Replace the README's two placeholders (your name, your repository URL), or keep the README you already have.
 2. If the writer-space uses git: `git add --renormalize .`, commit, and set its commit name, email and `pull.rebase` in every clone (`GITHUB-SETUP.md`, section 1).
 3. Copy the "On Windows" paragraph from the end of "Commands" in `templates/writer-space/AGENTS.md` into your root `AGENTS.md`, at the same place.
 4. Optionally copy the `README.md` line from `templates/writer-space/CONTEXT.md` into your root `CONTEXT.md`.
